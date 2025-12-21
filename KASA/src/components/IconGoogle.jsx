@@ -1,5 +1,9 @@
 import React from 'react';
 
-export default function IconGoogle({ className = '', children }) {
-    return <i className={`material-symbols-outlined ${className}`}>{children}</i>;
+export default function IconGoogle({ className = '', children, ...restProps }) {
+    return (
+        <i onClick={restProps.onClick} className={`material-symbols-outlined icon ${className}`}>
+            {children}
+        </i>
+    );
 }

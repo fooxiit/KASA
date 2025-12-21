@@ -1,0 +1,61 @@
+@use '../Abstracts/index';
+
+.accordion {
+    width: 100%;
+    border-radius: 5px;
+    background: index.$gray;
+
+    &__header {
+        border-radius: 5px;
+        padding: 10px 20px 10px 10px;
+        background: index.$primary;
+        z-index: 1;
+    }
+    &__title {
+        font-weight: 700;
+        color: index.$white;
+    }
+    &__icon {
+        color: index.$white;
+        cursor: pointer;
+        transition: all 200ms;
+        &--open {
+            transform: rotate(180deg);
+        }
+    }
+    &__body {
+        transform-origin: top;
+        overflow: hidden;
+        padding: 25px 28px 20px 20px;
+        background: index.$gray;
+        z-index: 0;
+        &__content {
+            transform: translateY(200%);
+        }
+        &--open {
+            animation: grow 1s ease forwards;
+            & .accordion__body__content {
+                animation: fade-down 250ms 350ms ease forwards;
+            }
+        }
+    }
+}
+@keyframes grow {
+    0% {
+        transform: scaleY(0);
+    }
+
+    100% {
+        transform: scaleY(1);
+    }
+}
+
+@keyframes fade-down {
+    0% {
+        transform: translateY(-200%);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
