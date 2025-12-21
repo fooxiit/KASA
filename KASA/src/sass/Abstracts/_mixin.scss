@@ -1,0 +1,38 @@
+@mixin desktop-font-small {
+    font-size: 14px;
+}
+@mixin desktop-font-medium {
+    font-size: 18px;
+}
+@mixin desktop-font-large {
+    font-size: 24px;
+}
+@mixin desktop-font-xlarge {
+    font-size: 48px;
+}
+@mixin desktop-font-xxlarge {
+    font-size: 36px;
+}
+@mixin desktop-font-xxxlarge {
+    font-size: 288px;
+}
+
+//mobile font size
+@mixin mobile-font-xsmall {
+    font-size: 10px;
+}
+@mixin mobile-font-small {
+    font-size: 12px;
+}
+@mixin mobile-font-medium {
+    font-size: 13px;
+}
+@mixin mobile-font-large {
+    font-size: 14px;
+}
+@mixin mobile-font-xlarge {
+    font-size: 18px;
+}
+@mixin mobile-font-xxlarge {
+    font-size: 96px;
+}
