@@ -14,7 +14,6 @@ export default function NavBar() {
 }
 
 function linkisActive({ isActive, isPending }) {
-    console.log(isActive, isPending);
     if (isPending) return 'nav-bar__link--pending';
     if (isActive) return 'nav-bar__link--active';
     return '';
