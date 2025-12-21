@@ -1,0 +1,12 @@
+@use '../Abstracts/index';
+.nav-bar {
+    display: flex;
+    align-items: center;
+    gap: 57px;
+    &__link {
+        @include index.desktop-font-large;
+        &--active {
+            text-decoration: underline;
+        }
+    }
+}
