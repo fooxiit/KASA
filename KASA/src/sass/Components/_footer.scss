@@ -1,0 +1,15 @@
+@use '../Abstracts/index';
+footer {
+    background: index.$black;
+    display: flex;
+    flex-direction: column;
+    gap: 28.56px;
+    width: 100%;
+    height: 209px;
+    justify-content: center;
+    align-items: center;
+    & span {
+        color: index.$white;
+        @include index.desktop-font-large;
+    }
+}

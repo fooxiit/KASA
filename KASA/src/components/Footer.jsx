@@ -1,5 +1,10 @@
-import React from 'react';
+import { STRING } from '../constant/String';
 
 export default function Footer() {
-    return <div>Footer</div>;
+    return (
+        <footer>
+            <img src="/LOGO_white.svg" alt="logo" />
+            <span>{STRING.FR.COPYRIGHT}</span>
+        </footer>
+    );
 }
