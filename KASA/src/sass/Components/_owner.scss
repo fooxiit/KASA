@@ -1,0 +1,15 @@
+@use '../Abstracts/index';
+.owner {
+    gap: 10px;
+    width: max-content;
+    &__name {
+        text-align: left;
+        color: index.$primary;
+    }
+    &__portrait {
+        width: 64px;
+        height: 64px;
+        border-radius: 100%;
+        overflow: hidden;
+    }
+}

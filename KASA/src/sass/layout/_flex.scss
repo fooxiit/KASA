@@ -3,6 +3,9 @@
     &--column {
         flex-direction: column;
     }
+    &--end-item {
+        align-items: end;
+    }
     &--centre-content {
         justify-content: center;
     }
