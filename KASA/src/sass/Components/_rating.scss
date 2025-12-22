@@ -1,0 +1,13 @@
+.rating {
+    gap: 10px;
+    &__star {
+        filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(4353%) hue-rotate(175deg) brightness(111%) contrast(78%);
+        &--active {
+            filter: brightness(0) saturate(100%) invert(49%) sepia(40%) saturate(2145%) hue-rotate(326deg) brightness(100%) contrast(102%);
+        }
+        & img {
+            width: 24px;
+            height: 24px;
+        }
+    }
+}
