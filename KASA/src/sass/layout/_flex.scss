@@ -3,6 +3,9 @@
     &--column {
         flex-direction: column;
     }
+    &--wrap {
+        flex-wrap: wrap;
+    }
     &--end-item {
         align-items: end;
     }

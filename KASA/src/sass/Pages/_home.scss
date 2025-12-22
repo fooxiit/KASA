@@ -1,0 +1,19 @@
+@use '../Abstracts/index';
+.home {
+    height: 100%;
+    margin: 50px 100px;
+    gap: 43px;
+    &__banner {
+        height: 163px;
+    }
+    &__apartments {
+        overflow: auto;
+        border-radius: 25px;
+        background: index.$gray;
+        z-index: 0;
+        flex-basis: 0;
+        flex-grow: 1;
+        gap: 50px 60px;
+        padding: 56px 50px 43px 50px;
+    }
+}
