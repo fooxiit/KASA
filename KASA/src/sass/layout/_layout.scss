@@ -1,0 +1,8 @@
+.layout {
+    overflow: hidden;
+    &__body {
+        max-width: 50px 100px;
+        flex-grow: 1;
+        flex-basis: 0;
+    }
+}

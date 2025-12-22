@@ -4,9 +4,11 @@ import Header from '../components/header/Header';
 
 export default function Layout() {
     return (
-        <div>
+        <div className="layout flex flex--column">
             <Header />
-            <Outlet />
+            <div className="layout__body">
+                <Outlet />
+            </div>
             <Footer />
         </div>
     );
