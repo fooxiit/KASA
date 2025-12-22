@@ -1,0 +1,10 @@
+@use '../Abstracts/index';
+.tag {
+    width: 115px;
+    padding: 3px 0 2px 0;
+    color: index.$white;
+    background: index.$primary;
+    border-radius: 10px;
+    @include index.desktop-font-small;
+    font-weight: 700;
+}
