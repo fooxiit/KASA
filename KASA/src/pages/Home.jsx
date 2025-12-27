@@ -1,11 +1,10 @@
-import { Link } from 'react-router';
+import { Link, useLoaderData } from 'react-router';
 import ApartmentCard from '../components/apartment/ApartmentCard';
 import Banner from '../components/banner';
 import { STRING } from '../constant/String';
-import useFetchApartments from '../hook/home/useFetchApartements';
 
 export default function Home() {
-    const { apartments, loading } = useFetchApartments();
+    const { apartments } = useLoaderData();
     return (
         <div className="home flex flex--column">
             <section className="home__banner">
@@ -13,24 +12,16 @@ export default function Home() {
                     {STRING.FR.TITLE}
                 </Banner>
             </section>
-            <Apartements apartments={apartments} loading={loading} />
+            <Apartements apartments={apartments} />
         </div>
     );
 }
-function Apartements({ apartments, loading }) {
-    if (loading)
-        return (
-            <section className="home__apartments">
-                <div>loading</div>
-            </section>
-        );
+function Apartements({ apartments }) {
     return (
         <section className="home__apartments flex flex--wrap flex--centre-content">
             {apartments.map((apartment) => (
-                <Link to={`/apartement/${apartment.id}`}>
-                    <ApartmentCard key={apartment.id} imgSrc={apartment.cover}>
-                        {apartment.title}
-                    </ApartmentCard>
+                <Link key={apartment.id} to={`/apartement/${apartment.id}`}>
+                    <ApartmentCard imgSrc={apartment.cover}>{apartment.title}</ApartmentCard>
                 </Link>
             ))}
         </section>

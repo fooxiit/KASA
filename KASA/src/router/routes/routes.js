@@ -1,9 +1,9 @@
 import { STRING } from '../../constant/String';
-import About from '../../pages/About';
-import Apartment from '../../pages/Apartment';
-import Home from '../../pages/Home';
-import NotFound from '../../pages/NotFound';
 import Layout from '../Layout';
+import homeRoute from './home';
+import aboutRoute from './about';
+import errorRoute from './error';
+import apartmentRoute from './apartement';
 
 export const routeLink = [
     {
@@ -20,21 +20,7 @@ const routes = [
     {
         path: '/',
         Component: Layout,
-        children: [
-            { index: true, Component: Home },
-            {
-                path: 'about',
-                Component: About,
-            },
-            {
-                path: 'not-found',
-                Component: NotFound,
-            },
-            {
-                path: 'apartement/:id',
-                Component: Apartment,
-            },
-        ],
+        children: [homeRoute, aboutRoute, errorRoute, apartmentRoute],
     },
 ];
 
