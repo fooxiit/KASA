@@ -9,16 +9,16 @@ class ApartmentService {
             const apartements = await apartmentsRequest.json();
             return { error: false, data: apartements };
         } else {
-            return { error: apartmentsRequest.status };
+            return { error: true, status: apartmentsRequest.status };
         }
     }
 
     static async getByid(id, abort) {
         const apartements = await this.get(abort);
-        if (apartements.error !== false) return apartements;
+        if (apartements.error) return apartements;
         const apartement = apartements.data.find((apartement) => apartement.id === id);
         if (apartement) return { error: false, data: apartement };
-        return { error: 404 };
+        return { error: true, status: 404 };
     }
 }
 
