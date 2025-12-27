@@ -3,7 +3,7 @@ import IconGoogle from './IconGoogle';
 import ICON from '../constant/Icon';
 import useAccordion from '../hook/accordion/useAccordion';
 
-export default function Accordion({ titel, initialState, children }) {
+export default function Accordion({ titel, initialState = false, children }) {
     const [isOpen, toogle] = useAccordion(initialState);
 
     return (

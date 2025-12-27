@@ -15,7 +15,7 @@ class ApartementRepository {
     static async getApartementById(id, abort) {
         const apartement = await ApartmentService.getByid(id, abort);
         if (apartement.error !== false) return { error: true, message: 'error fetching apartement', status: apartement.error };
-        return new Apartment(apartement.data);
+        return { data: new Apartment(apartement.data), error: false };
     }
 }
 

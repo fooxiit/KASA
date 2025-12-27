@@ -1,3 +1,4 @@
+import { redirect } from 'react-router';
 import ApartementRepository from '../../data/apartmentRepository';
 import Apartment from '../../pages/Apartment';
 
@@ -9,8 +10,9 @@ const route = {
 
 async function loader({ request, params }) {
     const { id } = params;
-    const apartements = await ApartementRepository.getApartementById(id, request.signals);
-    return apartements;
+    const apartement = await ApartementRepository.getApartementById(id, request.signals);
+    if (apartement.error) redirect('/error');
+    return apartement.data;
 }
 
 export default route;
