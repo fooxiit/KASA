@@ -1,7 +1,8 @@
 @use '../Abstracts/index';
 .tag {
-    width: 115px;
-    padding: 3px 0 2px 0;
+    padding: 5px 30px;
+    width: max-content;
+    min-width: 115px;
     color: index.$white;
     background: index.$primary;
     border-radius: 10px;

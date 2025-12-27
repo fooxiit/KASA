@@ -1,7 +1,7 @@
 import Error from '../../pages/Error';
 
 const route = {
-    path: 'error',
+    path: 'error/:errorStatus',
     Component: Error,
 };
 

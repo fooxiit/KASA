@@ -7,6 +7,7 @@ export const STRING = {
         },
         ERROR: {
             404: "Oups! La page que vous demandez n'existe pas.",
+            DEFAULT: "Oups! Quel que chose c'est mal passé.",
         },
         BACK_TO_HOME: 'Retourner sur la page d’accueil',
         EQUIPMENT: 'Équipements',

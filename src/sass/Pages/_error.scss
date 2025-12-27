@@ -1,0 +1,16 @@
+@use '../Abstracts/index';
+.error {
+    height: 100%;
+    color: index.$primary;
+    gap: 139px;
+    &__status {
+        @include index.desktop-font-xxxlarge;
+    }
+    &__message {
+        @include index.desktop-font-xlarge;
+    }
+    &__home {
+        color: index.$black;
+        text-decoration: underline;
+    }
+}
