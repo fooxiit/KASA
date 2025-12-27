@@ -1,0 +1,42 @@
+@use '../Abstracts/index';
+.apartment {
+    gap: 20px;
+    margin-bottom: 50px;
+    height: 100%;
+    grid-auto-rows: max-content;
+    &__carousel {
+        border-radius: 25px;
+        overflow: hidden;
+        margin-bottom: 10px;
+        grid-row: 1/3;
+        grid-column: 1/9;
+        height: 415px;
+    }
+    &__name {
+        grid-row: 3/5;
+        grid-column: 1/8;
+        & h1 {
+            @include index.desktop-font-xlarge;
+            color: index.$primary;
+        }
+    }
+    &__host {
+        grid-row: 3/5;
+        grid-column: 8/9;
+    }
+    &__tags {
+        gap: 10px;
+        height: fit-content;
+        grid-row: 5/7;
+        grid-column: 1/2;
+    }
+    &__rating {
+        grid-row: 5/7;
+        grid-column: 8/9;
+    }
+    &__accordion {
+        gap: 76px;
+        grid-row: 7/9;
+        grid-column: 1/9;
+    }
+}

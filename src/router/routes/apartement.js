@@ -11,7 +11,9 @@ const route = {
 async function loader({ request, params }) {
     const { id } = params;
     const apartement = await ApartementRepository.getApartementById(id, request.signals);
-    if (apartement.error) redirect('/error');
+    console.log(apartement.error);
+    if (apartement.error) return redirect('/error');
+    console.log(apartement);
     return apartement.data;
 }
 

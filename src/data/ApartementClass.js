@@ -1,5 +1,5 @@
 class Apartment {
-    constructor({ id, title, cover, pictures, description, host, rating, location, equipements, tags }) {
+    constructor({ id, title, cover, pictures, description, host, rating, location, equipments, tags }) {
         this.id = id;
         this.title = title;
         this.cover = cover;
@@ -8,7 +8,7 @@ class Apartment {
         this.host = deconposeHost(host);
         this.rating = parseInt(rating);
         this.location = location;
-        this.equipements = equipements;
+        this.equipments = equipments;
         this.tags = tags;
     }
 }

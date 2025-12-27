@@ -1,10 +1,8 @@
 .layout {
-    overflow: hidden;
-    height: 100vh;
+    height: 100%;
     &__body {
-        overflow: hidden;
         margin: 50px 100px;
+        flex-basis: min-content;
         flex-grow: 1;
-        flex-basis: 0;
     }
 }

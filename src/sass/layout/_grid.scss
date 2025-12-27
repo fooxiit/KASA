@@ -1,0 +1,9 @@
+.grid {
+    display: grid;
+    &--8r {
+        grid-template-rows: repeat(8, 1fr);
+    }
+    &--8c {
+        grid-template-columns: repeat(8, 1fr);
+    }
+}

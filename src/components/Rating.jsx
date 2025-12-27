@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 
-export default function Rating({ rate }) {
+export default function Rating({ rate, className = '' }) {
     const rateAray = useMemo(
         () =>
             Array(5)
@@ -11,7 +11,7 @@ export default function Rating({ rate }) {
                 }),
         [rate]
     );
-    return <div className="rating flex">{rateAray}</div>;
+    return <div className={`rating flex ${className}`}>{rateAray}</div>;
 }
 
 export function Star({ active }) {
