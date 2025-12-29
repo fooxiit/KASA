@@ -4,5 +4,8 @@
         margin: 50px 100px;
         flex-basis: min-content;
         flex-grow: 1;
+        @media screen and (max-width: 1040px) {
+            margin: 27px 20px;
+        }
     }
 }

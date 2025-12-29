@@ -3,8 +3,14 @@
     display: flex;
     align-items: center;
     gap: 57px;
+    @media screen and (max-width: 670px) {
+        gap: 27px;
+    }
     &__link {
         @include index.desktop-font-large;
+        @media screen and (max-width: 670px) {
+            @include index.mobile-font-small;
+        }
         &--active {
             text-decoration: underline;
         }

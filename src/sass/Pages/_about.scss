@@ -2,6 +2,9 @@
     &__banner {
         height: 223px;
         margin-bottom: 38px;
+        @media screen and (max-width: 655px) {
+            height: 111px;
+        }
     }
     &__accordion {
         gap: 30px;

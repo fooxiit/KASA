@@ -34,5 +34,8 @@
         text-align: center;
         @include index.desktop-font-xxlarge;
         font-weight: 700;
+        @media screen and (max-width: 920px) {
+            @include index.desktop-font-large;
+        }
     }
 }

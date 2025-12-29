@@ -3,14 +3,26 @@
     height: 100%;
     color: index.$primary;
     gap: 139px;
+    padding: 57px;
     &__status {
         @include index.desktop-font-xxxlarge;
+        @media screen and (max-width: 655px) {
+            @include index.mobile-font-xxlarge;
+        }
     }
     &__message {
+        text-align: center;
+        font-weight: 500;
         @include index.desktop-font-xlarge;
+        @media screen and (max-width: 655px) {
+            @include index.mobile-font-xlarge;
+        }
     }
     &__home {
         color: index.$black;
         text-decoration: underline;
+        @media screen and (max-width: 655px) {
+            @include index.mobile-font-large;
+        }
     }
 }

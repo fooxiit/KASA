@@ -8,4 +8,9 @@
     border-radius: 10px;
     @include index.desktop-font-small;
     font-weight: 700;
+    @media screen and (max-width: 655px) {
+        @include index.mobile-font-xsmall;
+        min-width: 84px;
+        padding: 5px 20px;
+    }
 }

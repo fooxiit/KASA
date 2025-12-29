@@ -8,8 +8,16 @@ footer {
     min-height: 209px;
     justify-content: center;
     align-items: center;
+    @media screen and (max-width: 480px) {
+        gap: 14px;
+    }
     & span {
         color: index.$white;
         @include index.desktop-font-large;
+        @media screen and (max-width: 480px) {
+            @include index.mobile-font-large;
+            max-width: 135px;
+            text-align: center;
+        }
     }
 }

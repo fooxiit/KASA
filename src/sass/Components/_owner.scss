@@ -5,6 +5,11 @@
     &__name {
         text-align: left;
         color: index.$primary;
+        @media screen and (max-width: 655px) {
+            span {
+                @include index.mobile-font-small;
+            }
+        }
     }
     &__portrait {
         width: 64px;
