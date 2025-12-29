@@ -1,4 +1,4 @@
-import ApartmentService from './apartemementService';
+import ApartmentService from './ApartemementService';
 import Apartment from './ApartementClass';
 
 class ApartementRepository {
@@ -7,7 +7,7 @@ class ApartementRepository {
     }
     static async getAllApartements(abort) {
         const apartements = await ApartmentService.get(abort);
-        if (apartements.error) return { error: true, message: 'error fetching apartements', status: apartements.error };
+        if (apartements.error) return { error: true, message: 'error fetching apartements', status: apartements.status };
         apartements.data = apartements.data.map((apartement) => new Apartment(apartement));
         return apartements;
     }

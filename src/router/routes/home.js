@@ -10,7 +10,7 @@ const route = {
 
 async function loader({ request }) {
     const apartements = await ApartementRepository.getAllApartements(request.signal);
-    if (apartements.error) return redirect('/error');
+    if (apartements.error) return redirect(`/error/${apartements.status}`);
     return { apartments: apartements.data };
 }
 

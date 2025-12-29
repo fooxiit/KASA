@@ -4,12 +4,17 @@ class ApartmentService {
     }
 
     static async get(abort) {
-        const apartmentsRequest = await fetch('/apartments.json', { signal: abort });
-        if (apartmentsRequest.ok) {
-            const apartements = await apartmentsRequest.json();
-            return { error: false, data: apartements };
-        } else {
-            return { error: true, status: apartmentsRequest.status };
+        try {
+            const apartmentsRequest = await fetch('/apartments.json', { signal: abort });
+            if (apartmentsRequest.ok) {
+                const apartements = await apartmentsRequest.json();
+                return { error: false, data: apartements };
+            } else {
+                return { error: true, status: apartmentsRequest.status };
+            }
+        } catch (err) {
+            console.error(err);
+            return { error: true, status: 500 };
         }
     }
 

@@ -2,7 +2,7 @@ import { Link, useParams } from 'react-router';
 import { STRING } from '../constant/String';
 
 export default function Error() {
-    const { errorStatus } = useParams();
+    const { errorStatus = '404' } = useParams();
     return (
         <div className="error flex flex--column flex--centre-item flex--centre-content">
             {errorStatus && <h1 className="error__status">{errorStatus}</h1>}

@@ -4,6 +4,7 @@ import homeRoute from './home';
 import aboutRoute from './about';
 import errorRoute from './error';
 import apartmentRoute from './apartement';
+import Error from '../../pages/Error';
 
 export const routeLink = [
     {
@@ -21,6 +22,10 @@ const routes = [
         path: '/',
         Component: Layout,
         children: [homeRoute, aboutRoute, errorRoute, apartmentRoute],
+    },
+    {
+        path: '*',
+        Component: Error,
     },
 ];
 
