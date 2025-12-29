@@ -8,9 +8,9 @@ export default function Carousel({ className, items }) {
     return (
         <div className={`carousel ${className}`}>
             <div className="carousel__items flex">
-                <Item key={`item/${curentItems.indexs.prev}`} src={curentItems.prev} />
+                {curentItems.prev && <Item key={`item/${curentItems.indexs.prev}`} src={curentItems.prev} />}
                 <Item ref={curentRef} key={`item/${curentItems.indexs.curent}`} src={curentItems.curent} />
-                <Item key={`item/${curentItems.indexs.next}`} src={curentItems.next} />
+                {curentItems.next && <Item key={`item/${curentItems.indexs.next}`} src={curentItems.next} />}
             </div>
             {items.length > 1 ? <Control prev={previousItem} indicators={{ curent: curentItems.indexs.curent + 1, length: items.length }} next={nextItem} /> : null}
         </div>

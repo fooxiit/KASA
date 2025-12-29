@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 function useCarousel(items) {
-    const [curentItems, setCurentItems] = useState(getItems(0, items));
+    const [curentItems, setCurentItems] = useState({ indexs: getIndexs(0, items.length), prev: null, curent: items[0], next: null });
     const curentRef = useRef();
     useEffect(() => {
         if (curentRef && curentRef.current) {
