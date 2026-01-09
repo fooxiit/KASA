@@ -10,6 +10,7 @@
         @include index.desktop-font-large;
         @media screen and (max-width: 670px) {
             @include index.mobile-font-small;
+            text-transform: uppercase;
         }
         &--active {
             text-decoration: underline;
