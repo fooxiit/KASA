@@ -29,6 +29,9 @@
         &__indicators {
             grid-row: 8;
             grid-column: 4/6;
+            @media screen and (max-width: 670px) {
+                display: none;
+            }
         }
     }
     &__items {
